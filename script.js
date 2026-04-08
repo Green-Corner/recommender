@@ -76,7 +76,7 @@ function renderOptions() {
 
 form.addEventListener("submit", (event) => {
   event.preventDefault();
-  window.location.href = getBuiltUrl();
+  window.open(getBuiltUrl(), "_blank", "noopener,noreferrer");
 });
 
 renderOptions();

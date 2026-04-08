@@ -14,20 +14,32 @@
   </head>
   <body>
     <main class="page-shell">
-      <section class="recommender-card" aria-labelledby="recommender-heading">
-        <p class="step-label">Step 1 of 3</p>
-        <h2 id="recommender-heading">What brings you here today?</h2>
+      <div class="recommender-layout">
+        <div class="brand-lockup" aria-label="ASU for Life">
+          <img
+            class="brand-mark"
+            src="./asu-for-life-logo-dark.svg"
+            alt=""
+            aria-hidden="true"
+          />
+          <span class="brand-text">ASU for Life</span>
+        </div>
 
-        <form class="recommender-form" id="recommender-form">
-          <div class="option-list" id="option-list"></div>
+        <section class="recommender-card" aria-labelledby="recommender-heading">
+          <p class="step-label">Step 1 of 3</p>
+          <h2 id="recommender-heading">What brings you here today?</h2>
 
-          <div class="actions">
-            <button class="next-button" id="next-button" type="submit" disabled>
-              Next
-            </button>
-          </div>
-        </form>
-      </section>
+          <form class="recommender-form" id="recommender-form">
+            <div class="option-list" id="option-list"></div>
+
+            <div class="actions">
+              <button class="next-button" id="next-button" type="submit" disabled>
+                Next
+              </button>
+            </div>
+          </form>
+        </section>
+      </div>
     </main>
 
     <script src="./script.js"></script>
